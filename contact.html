@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Shuvo Chowdhury Rahul</title>
+<meta name="description" content="Get in touch with Shuvo Chowdhury Rahul about research, instructional design, teaching, or collaboration.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">Shuvo&nbsp;Rahul<span class="dot">.</span></a>
+    <nav class="nav-links" id="nav-links" aria-label="Primary">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="research.html" class="nav-link">Research</a>
+      <a href="projects.html" class="nav-link">Projects</a>
+      <a href="teaching.html" class="nav-link">Teaching</a>
+      <a href="contact.html" class="nav-link nav-cta">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+      <svg class="icon icon--lg"><use href="assets/icons.svg#icon-menu"></use></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero container section--tight">
+    <span class="eyebrow">Contact</span>
+    <h1 class="hero-title" style="max-width: 16ch;">Let's start a conversation</h1>
+    <p class="hero-lede">Whether it's research, instructional design, teaching, or a possible collaboration — I'd be glad to hear from you and usually reply within a few days.</p>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="contact-grid">
+
+        <div data-reveal>
+          <div class="contact-info-item">
+            <h4>Email</h4>
+            <a href="mailto:shuvo.rahul@ucalgary.ca">shuvo.rahul@ucalgary.ca</a>
+          </div>
+          <div class="contact-info-item">
+            <h4>Institution</h4>
+            <p>Werklund School of Education,<br>University of Calgary</p>
+          </div>
+          <div class="contact-info-item">
+            <h4>Location</h4>
+            <p>Calgary, Alberta, Canada</p>
+          </div>
+
+          <div class="social-row">
+            <a class="social-link" href="https://www.linkedin.com/in/shuvochyrahul" target="_blank" rel="noopener">
+              <svg class="icon"><use href="assets/icons.svg#icon-link"></use></svg>LinkedIn
+            </a>
+            <a class="social-link" href="https://scholar.google.ca/citations?hl=en&user=uriNMgQAAAAJ" target="_blank" rel="noopener">
+              <svg class="icon"><use href="assets/icons.svg#icon-book-open"></use></svg>Google Scholar
+            </a>
+            <a class="social-link" href="mailto:shuvo.rahul@ucalgary.ca">
+              <svg class="icon"><use href="assets/icons.svg#icon-mail"></use></svg>Email
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <!-- Client-side validation only. To receive real submissions, point this
+               form at a backend such as Formspree or Netlify Forms. -->
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="name">Name<span class="required">*</span></label>
+              <input class="form-input" type="text" id="name" name="name" autocomplete="name" required>
+              <p class="form-error"><svg class="icon" style="width:1rem;height:1rem"><use href="assets/icons.svg#icon-close"></use></svg>Please enter your name.</p>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="email">Email<span class="required">*</span></label>
+              <input class="form-input" type="email" id="email" name="email" autocomplete="email" required>
+              <p class="form-error"><svg class="icon" style="width:1rem;height:1rem"><use href="assets/icons.svg#icon-close"></use></svg>Please enter a valid email address.</p>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="org">Affiliation</label>
+              <input class="form-input" type="text" id="org" name="org" autocomplete="organization">
+              <p class="form-hint">Optional — your institution or organization.</p>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="message">Message<span class="required">*</span></label>
+              <textarea class="form-textarea" id="message" name="message" required></textarea>
+              <p class="form-error"><svg class="icon" style="width:1rem;height:1rem"><use href="assets/icons.svg#icon-close"></use></svg>Please add a short message.</p>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%">Send message</button>
+            <div class="form-status" id="form-status" role="status" aria-live="polite">
+              <svg class="icon"><use href="assets/icons.svg#icon-check-circle"></use></svg>
+              Thanks — your message has been noted. I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <p class="footer-name">Shuvo Chowdhury Rahul</p>
+      <p class="footer-tagline">MA in Learning Sciences (Educational Research), University of Calgary. Instructional design &amp; eLearning; EDI in STEM education.</p>
+    </div>
+    <nav aria-label="Site">
+      <p class="footer-heading">Explore</p>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="research.html">Research</a>
+        <a href="projects.html">Projects</a>
+        <a href="teaching.html">Teaching</a>
+      </div>
+    </nav>
+    <nav aria-label="Connect">
+      <p class="footer-heading">Connect</p>
+      <div class="footer-links">
+        <a href="mailto:shuvo.rahul@ucalgary.ca">shuvo.rahul@ucalgary.ca</a>
+        <a href="https://www.linkedin.com/in/shuvochyrahul" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://scholar.google.ca/citations?hl=en&user=uriNMgQAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+      </div>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>&copy; <span id="year"></span> Shuvo Chowdhury Rahul</p>
+    <p>Werklund School of Education · University of Calgary</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
